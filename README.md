@@ -56,11 +56,11 @@ See [example notebook](notebooks/examples/how-to-use-aesa-methods.ipynb) for det
 ## Installation
 
 ```bash
-# from PyPI (recommended)
-pip install aesa-pbs
+# from GitHub
+pip install git+https://github.com/vtulus/AESAmethods.git
 
 # or with uv
-uv add aesa-pbs
+uv add git+https://github.com/vtulus/AESAmethods.git
 
 # for development
 uv pip install -e .
